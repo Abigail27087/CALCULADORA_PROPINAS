@@ -1,0 +1,16 @@
+<div class="contenedor">
+
+<h1>Calculadora de Propinas</h1>
+
+<label>Monto de la cuenta:</label>
+<input type="number" [(ngModel)]="cuenta">
+
+<label>Porcentaje de propina:</label>
+<input type="number" [(ngModel)]="porcentaje">
+
+<button (click)="calcularPropina()">Calcular</button>
+
+<h3>Propina: {{propina}}</h3>
+<h3>Total a pagar: {{total}}</h3>
+
+</div>

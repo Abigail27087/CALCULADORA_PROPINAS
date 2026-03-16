@@ -1,0 +1,21 @@
+.contenedor{
+    width:300px;
+    margin:auto;
+    text-align:center;
+    margin-top:100px;
+    font-family:Arial;
+}
+
+input{
+    width:100%;
+    padding:8px;
+    margin:10px 0;
+}
+
+button{
+    padding:10px;
+    width:100%;
+    background:#4CAF50;
+    color:white;
+    border:none;
+}
